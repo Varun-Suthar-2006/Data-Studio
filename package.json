@@ -1,0 +1,39 @@
+{
+  "name": "data-workbench-react",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n web,api \"vite\" \"npm run server\"",
+    "web": "vite",
+    "server": "node --env-file-if-exists=.env server/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite build && npm run server",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.4",
+    "express": "^5.3.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.96.0",
+    "mysql2": "^3.27.0",
+    "node-cron": "^4.6.2",
+    "nodemailer": "^11.3.0",
+    "papaparse": "^5.7.2",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "embedded-postgres": "^19.0.0-beta.20",
+    "smtp-server": "^3.23.3",
+    "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
